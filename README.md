@@ -1,6 +1,6 @@
 # 🎤 Voice Vibe Coder
 
-A high-energy, low-latency, voice-based AI coding assistant for Antigravity/VS Code. Powered by the **Gemini 2.5 Flash Live API** via the official `@google/genai` SDK.
+A high-energy, low-latency, voice-based AI coding assistant for Antigravity/VS Code. Powered by the **Gemini 3.1 Flash Live API** via the official `@google/genai` SDK.
 
 ![Voice Vibe Coder Logo](https://img.shields.io/badge/Vibe-Coder-neon?style=for-the-badge&logo=google-gemini)
 
@@ -39,7 +39,16 @@ Voice Vibe Coder uses a split-process architecture to solve the "Webview Sandbox
   ```
 - **API Key**: A Google Gemini API Key from [AI Studio](https://aistudio.google.com/).
 
-### Installation
+### Installation (Quick Start for Testers)
+
+If you just want to test the extension, download the latest `.vsix` from the [Releases](https://github.com/kengoon/voice-vibe-coder/releases) page.
+
+1.  Open Antigravity or VS Code.
+2.  Go to the **Extensions** view (`Ctrl+Shift+X`).
+3.  Click the `...` menu in the top right of the Extensions panel.
+4.  Select **Install from VSIX...** and choose the downloaded file.
+
+### Installation (From Source)
 
 1.  Clone the repository:
     ```bash
